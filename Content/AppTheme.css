@@ -1,0 +1,143 @@
+/* Shared, minimalist theme for the whole system (Admin / Academic / HR).
+   Goal: calm, professional, “real website” look. */
+
+:root{
+  --app-bg: #f6f7fb;
+  --app-surface: #ffffff;
+  --app-surface-2: #fbfcfe;
+  --app-border: rgba(15, 23, 42, 0.10);
+  --app-text: #0f172a;
+  --app-muted: rgba(15, 23, 42, 0.62);
+
+  --app-primary: #2563eb;   /* blue-600 */
+  --app-primary-hover: #1d4ed8;
+  --app-danger: #dc2626;
+
+  --app-radius: 14px;
+  --app-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+  background: var(--app-bg) !important;
+  color: var(--app-text) !important;
+  line-height: 1.45;
+}
+
+/* Subtle page header spacing */
+h1, h2, h3 {
+  letter-spacing: -0.01em;
+}
+
+/* Works for pages that already use bootstrap containers */
+.main-content.container {
+  padding-top: 90px;
+}
+
+/* Common card-like surface */
+.app-panel,
+.dark-box,
+.dashboard,
+.wrap,
+.card,
+.dark-box .dark-box,
+.dark-box .card {
+  background: var(--app-surface) !important;
+  border: 1px solid var(--app-border) !important;
+  border-radius: var(--app-radius);
+  box-shadow: var(--app-shadow);
+}
+
+/* Common buttons */
+.app-btn,
+.dark-btn,
+.asp-btn,
+.btn-modern,
+.next-btn,
+.dark-btn:hover,
+.asp-btn:hover,
+.btn-modern:hover {
+  transition: transform .12s ease, filter .12s ease, box-shadow .12s ease;
+}
+
+.app-btn,
+.dark-btn,
+.asp-btn,
+.btn-modern,
+.next-btn {
+  background: var(--app-primary);
+  color: #fff !important;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 10px 18px rgba(37, 99, 235, 0.16);
+}
+
+.app-btn:hover,
+.dark-btn:hover,
+.asp-btn:hover,
+.btn-modern:hover,
+.next-btn:hover {
+  background: var(--app-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 22px rgba(37, 99, 235, 0.18);
+}
+
+/* Inputs */
+.app-input,
+.input-dark,
+input[type="text"],
+input[type="password"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  color: var(--app-text);
+  background: var(--app-surface);
+  border: 1px solid var(--app-border);
+  border-radius: 10px;
+  padding: 10px 12px;
+  outline: none;
+}
+
+/* Force legacy dark pages to look consistent */
+.dark-box, .dashboard, .card, .wrap { color: var(--app-text) !important; }
+.grid-dark, table { background: transparent !important; }
+
+.app-input::placeholder,
+input::placeholder,
+textarea::placeholder {
+  color: rgba(15, 23, 42, 0.45);
+}
+
+/* Tables / grids */
+.grid-dark,
+table {
+  color: var(--app-text);
+}
+
+.grid-dark th,
+table th {
+  background: var(--app-surface-2);
+  color: var(--app-text);
+  border-bottom: 1px solid var(--app-border);
+}
+
+.grid-dark td,
+table td {
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+/* Messages */
+.app-success { color: #15803d; font-weight: 600; }
+.app-error { color: #b91c1c; font-weight: 600; }
+.app-muted { color: var(--app-muted); }
+
+/* Bootstrap navbar: keep it clean */
+.navbar {
+  box-shadow: 0 6px 18px rgba(15, 23, 42, 0.10);
+}
+
